@@ -1,0 +1,65 @@
+[{
+        "id": 1,
+        "name": "Rahul Sharma",
+        "age": 20,
+        "branch": "Computer Science",
+        "year": 2,
+        "cgpa": 9.0
+    },
+    {
+        "id": 2,
+        "name": "Vanshaj Rana",
+        "age": 20,
+        "branch": "Textile Technology",
+        "year": 2,
+        "cgpa": 9.0
+    },
+    {
+        "id": 3,
+        "name": "Aman Verma",
+        "age": 21,
+        "branch": "Mechanical Engineering",
+        "year": 3,
+        "cgpa": 9.0
+    },
+    {
+        "id": 4,
+        "name": "Priya Singh",
+        "age": 19,
+        "branch": "Electronics",
+        "year": 2,
+        "cgpa": 9.0
+    },
+    {
+        "id": 5,
+        "name": "Karan Gupta",
+        "age": 22,
+        "branch": "Civil Engineering",
+        "year": 4,
+        "cgpa": 9.0
+    },
+    {
+        "id": 6,
+        "name": "Neha Sharma",
+        "age": 20,
+        "branch": "Computer Science",
+        "year": 2,
+        "cgpa": 9.0
+    },
+    {
+        "id": 7,
+        "name": "Arjun Mehta",
+        "age": 21,
+        "branch": "Electrical Engineering",
+        "year": 3,
+        "cgpa": 9.0
+    },
+    {
+        "id": 8,
+        "name": "Simran Kaur",
+        "age": 19,
+        "branch": "Textile Technology",
+        "year": 2,
+        "cgpa": 9.0
+    }
+]
